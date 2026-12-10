@@ -31,7 +31,7 @@ resource "aws_vpc_security_group_egress_rule" "outbound" {
 }
 # Create the EC2 Instances
 resource "aws_instance" "my_instance" {
-  ami = var.instance_ami # OS AMI ID
+    ami = var.instance_ami # OS AMI ID
 
 	instance_type = var.instance_type # Instance Type
 
